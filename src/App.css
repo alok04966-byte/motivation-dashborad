@@ -1,0 +1,200 @@
+/* Google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap');
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:'Inter',sans-serif;
+
+  background: radial-gradient(circle at top,#1a1a2e,#0f0f1a);
+  color:white;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* Glass Card */
+
+.container{
+  width:92%;
+  width:760px;
+
+  padding:40px;
+
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  border-radius:16px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.6);
+
+  text-align:center;
+
+  transition:transform .3s ease;
+}
+
+.container:hover{
+  transform:translateY(-4px);
+}
+
+/* Title */
+
+h1{
+  margin-bottom:40px;
+  font-size:42px;
+  font-weight:600;
+  line-height:1.2;
+  letter-spacing:1px;
+}
+
+/* Quote typography */
+
+.quote{
+  font-family:'Playfair Display',serif;
+  font-size:26px;
+  line-height:1.6;
+  margin:20px auto;
+  max-width:580px;
+  text-align:center;
+
+  opacity:0;
+  transform:translateY(10px);
+  animation:fadeQuote .6s ease forwards;
+}
+
+.author{
+  color:#9aa0ff;
+  font-size:16px;
+  margin-bottom:35px;
+}
+
+/* Buttons */
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+  margin-bottom:35px;
+}
+
+button{
+  border:none;
+  border-radius:8px;
+  padding:10px 18px;
+  font-size:14px;
+  cursor:pointer;
+
+  transition:all .2s ease;
+}
+
+/* Neon primary button */
+
+.new-btn{
+  background:#6c5cff;
+  color:white;
+  box-shadow:0 0 10px rgba(108,92,255,0.6);
+}
+
+.new-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 0 18px rgba(108,92,255,0.9);
+}
+
+/* Like button */
+
+.like-btn{
+  background:#ff4d6d;
+  color:white;
+}
+
+.like-btn:hover{
+  transform:translateY(-2px);
+}
+
+/* Show liked button */
+
+.show-btn{
+  background:#2d2d44;
+  color:white;
+}
+
+.show-btn:hover{
+  background:#3c3c5c;
+}
+
+/* Liked quotes list */
+
+.liked-list{
+  margin-top:20px;
+  text-align:left;
+}
+
+.liked-item{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+
+  padding:14px 16px;
+  border-radius:10px;
+
+  margin-bottom:12px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  gap:15px;
+}
+
+/* Remove button */
+
+.remove-btn{
+  background:#3a3a3a;
+  color:white;
+  font-size:12px;
+  padding:6px 12px;
+  border-radius:6px;
+}
+
+.remove-btn:hover{
+  background:#555;
+}
+
+/* Quote animation */
+
+@keyframes fadeQuote{
+
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+  .quote{
+    font-size:22px;
+  }
+
+  .container{
+    padding:28px;
+  }
+
+}
